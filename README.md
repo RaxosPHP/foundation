@@ -8,7 +8,7 @@
 
 Shared value objects, access traits and utility functions used throughout Raxos.
 
-[Documentation](https://raxos.dev/foundation/) | [Packagist](https://packagist.org/packages/raxos/foundation) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/foundation/) | [Packagist](https://packagist.org/packages/raxos/foundation) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - `Option`, `Some` and `None` for optional values.
 - IP parsing and array/magic-property access traits.
@@ -56,13 +56,13 @@ echo $label;
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=foundation
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
